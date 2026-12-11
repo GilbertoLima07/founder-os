@@ -7,7 +7,7 @@
 | Pedido do Founder | Pelo HQ: "Montem um plano de redução de horas para o lançamento, quero lançar até março/2027" e, no ajuste da T-0001: "preciso que seja reduzido o tempo para lançamento até fev/2027 - março/2027" |
 | Objetivo | O menor lançamento real que caiba até 31/03/2027 |
 | Squad | product-manager (cortes), tech-lead (horas e calendário), security-privacy-engineer (piso de segurança) |
-| Status | Aguardando aprovação |
+| Status | Aprovada para execução |
 
 ## Resultado
 
@@ -78,6 +78,7 @@ Margem até o piloto: praticamente zero. Se, na semana 5, banco e núcleo passar
 
 | Data | Etapa | Palavras do Founder |
 |---|---|---|
+| 2026-12-11 | Plano (Opção A e cortes) | aprovado no HQ |
 
 ## Registro de execução
 
@@ -87,3 +88,4 @@ Margem até o piloto: praticamente zero. Se, na semana 5, banco e núcleo passar
 | 2026-12-11 | product-manager | Opção A (128 h); Opção B recusada | Este arquivo |
 | 2026-12-11 | tech-lead | Horas revistas para 138 h; calendário semana a semana | Este arquivo |
 | 2026-12-11 | security-privacy-engineer | Exigiu achado 3, N4, N7 e registro de concessões | Este arquivo |
+| 2026-12-11 | tech-lead | Quebra da semana 1 e 4 decisões para o Founder (turno agendado) | `T-0002/semana-1.md` |
