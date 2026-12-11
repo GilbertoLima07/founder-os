@@ -12,3 +12,7 @@
 10. **Publicação** pelo DevOps & Release (`/preparar-release`), com confirmação.
 
 Decisões relevantes em qualquer etapa: `/registrar-decisao`.
+
+## Sem o Founder online
+
+Em horários fixos, o Chief of Staff roda um turno pelo roteiro de `turno.md`: lê a fila do HQ, avança até o próximo portão de aprovação e para.

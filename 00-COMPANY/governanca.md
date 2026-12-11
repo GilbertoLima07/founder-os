@@ -16,6 +16,8 @@ O Founder tem a decisão final sobre estratégia, mudanças críticas e publica�
 
 A autorização é registrada na tarefa: data, ação autorizada e as palavras do Founder. Vale só para a ação descrita.
 
+**Exceção dos turnos agendados:** nos turnos de `03-OPERATIONS/turno.md`, o Chief of Staff pode fazer push só em ramos `turno/T-XXXX` e abrir PR. Merge continua sendo do Founder, e o resto desta tabela continua exigindo autorização.
+
 ## Bloqueado
 
 - Ler arquivos `.env` e configurações de produção com segredos.
