@@ -43,4 +43,4 @@ Toda revisão do Tech Lead confere cada uma, uma por linha.
 - Assinatura pertence a uma igreja ou a uma pessoa; Doxa também vendido avulso para músicos (D-0004).
 - Compra sempre no site; cadeado de módulo visível só para administradores (D-0005).
 
-A arquitetura alvo detalhada é a entrega da tarefa T-0001.
+A arquitetura alvo detalhada é a entrega da tarefa T-0001: `arquitetura-alvo.md` (status **Proposta**, ADRs D-0006 a D-0015). As regras invioláveis acima continuam valendo até o Founder aceitar as ADRs; a proposta de novo texto está na seção 11 de `arquitetura-alvo.md`, e os achados novos N1–N9 estão na seção 1.2.

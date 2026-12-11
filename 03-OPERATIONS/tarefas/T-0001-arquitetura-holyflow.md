@@ -10,7 +10,7 @@
 | Responsável pela execução | software-architect |
 | Revisores independentes | tech-lead (viabilidade e quebra), security-privacy-engineer (riscos) |
 | Arquivos permitidos | `02-PRODUCTS/holyflow/`, `03-OPERATIONS/` |
-| Status | Em planejamento |
+| Status | Aguardando aprovação |
 
 ## Critérios de aceite
 
@@ -45,3 +45,15 @@
 | Data | Quem | O que | Evidência |
 |---|---|---|---|
 | 2026-12-11 | Chief of Staff | Founder OS recriado com o time v2 e a HolyFlow registrada | Commit inicial deste repositório |
+| 2026-12-11 | software-architect | Arquitetura alvo e ADRs D-0006 a D-0015 (Proposta) | `02-PRODUCTS/holyflow/arquitetura-alvo.md` |
+| 2026-12-11 | product-manager | Escopo mínimo por app e ordem de entrega | `02-PRODUCTS/holyflow/escopo-mvp.md` |
+| 2026-12-11 | security-privacy-engineer | 6 riscos críticos (2 novos: service role do Supabase no repositório, regras abertas no banco), LGPD por mundo | `02-PRODUCTS/holyflow/seguranca-lgpd.md` |
+| 2026-12-11 | tech-lead | Quebra em 35 semanas, 350 h, portões G0 a G6 | `02-PRODUCTS/holyflow/roadmap.md` |
+
+## Para aprovar
+
+- ADRs D-0006 a D-0015.
+- Roadmap (fases, portões, horas).
+- Doxa pessoal na fase Pessoal, depois do parecer da Apple.
+- Cortes do Doxa v1: chat, IA (DNA musical, compositor), grafo, afinador, metrônomo.
+- B1 (atualizar o Expo) e os custos de L0 e L1.
