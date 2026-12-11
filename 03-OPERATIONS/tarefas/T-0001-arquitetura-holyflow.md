@@ -10,7 +10,7 @@
 | Responsável pela execução | software-architect |
 | Revisores independentes | tech-lead (viabilidade e quebra), security-privacy-engineer (riscos) |
 | Arquivos permitidos | `02-PRODUCTS/holyflow/`, `03-OPERATIONS/` |
-| Status | Aguardando aprovação |
+| Status | Ajuste pedido |
 
 ## Critérios de aceite
 
@@ -39,6 +39,7 @@
 |---|---|---|
 | 2026-12-11 | Time v2 | "aprovado o time" |
 | 2026-12-11 | Recriar o Founder OS no GitHub | "crie os agentes de novo e faça o repositório" |
+| 2026-12-11 | Roadmap (pelo HQ) | Ajustar: "Chief, crie um novo plano.. preciso que seja reduzido o tempo para lançamento até fev/2027 - março/2027" (virou a T-0002) |
 
 ## Registro de execução
 
