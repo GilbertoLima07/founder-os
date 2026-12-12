@@ -69,5 +69,5 @@ Não tive acesso ao `louveflow-pro` (telas do Doxa, API), ao PWA do Manna nem a 
 
 ## Decisões que ficam com o Founder
 
-1. Se a landing do Atlas está no ar, tirar o "Disponível" de Doxa e Hope e esconder a lista de espera até ela gravar de verdade. É mudança fora do plano de março (~30 min), por isso só com o seu sim.
+1. Landing do Atlas: o Founder informou em 12/12 que ela **não está publicada**. A correção (tirar o "Disponível" de Doxa e Hope e só mostrar a lista de espera quando ela gravar de verdade) fica anotada como condição para publicar, sem trabalho agora.
 2. Mandar os prints da tabela acima para a revisão de design ir além do Atlas.

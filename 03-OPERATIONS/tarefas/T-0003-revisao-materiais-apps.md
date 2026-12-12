@@ -10,7 +10,7 @@
 | Responsável pela execução | chief-of-staff |
 | Revisores independentes | Founder (é análise, não código) |
 | Arquivos permitidos | `03-OPERATIONS/tarefas/T-0003*` |
-| Status | Entregue · espera decisão do Founder sobre a landing do Atlas |
+| Status | Entregue |
 
 ## Critérios de aceite
 
@@ -36,4 +36,5 @@
 
 | Data | Quem | O que | Evidência |
 |---|---|---|---|
+| 2026-12-12 | Founder (chat) | Landing do Atlas não está publicada; correção fica para antes de publicar | Mensagem no Claude Duet, 10h21 |
 | 2026-12-12 | Chief of Staff | Pedido lido no HQ; materiais do repositório e os dois HTMLs do Atlas revisados | `T-0003/revisao-materiais-apps.md` |
