@@ -64,6 +64,18 @@ Quebra do Tech Lead (proposta), feita no turno de 11/12/2026 depois da aprovaç�
 - O `mobile/AGENTS.md` manda ler a documentação do Expo v56, mas o código usa `"expo": "~54.0.0"` (`mobile/package.json:14`).
 - Horas: a T-0002 reservou 4 h para o monorepo e o F1 do roadmap previa 6 h; o CI ficou com 1 h. Se estourar, o resto vai para a semana 2.
 
+## Sem CNPJ ainda (12/12): impacto e opções
+
+O Founder informou no chat em 12/12: ainda não há CNPJ, ele vai abrir. As contas de empresa dependem de três passos em fila: abrir a empresa (prazo e custo **Não verificado**; costuma pedir contador e registro na junta, e o fim de ano pode atrasar), D-U-N-S (até 5 dias úteis + 2 para a Apple) e a verificação de cada loja (prazo **Não verificado**). A data do plano é contas aprovadas até 07/02, e o teste fechado da Play entra em 18/02.
+
+| Opção | O que é | Efeito no plano de março |
+|---|---|---|
+| A | Esperar o CNPJ e abrir as duas lojas como empresa | Cabe se a empresa sair até meados de janeiro. Se atrasar, o teste fechado de 18/02 escorrega e o piloto de 08/03 fica em risco |
+| B | Abrir as duas lojas como pessoa física agora e passar os apps para a empresa depois | Calendário original, que já contava com os 14 dias de teste fechado. O seu nome aparece como vendedor até a transferência (transferência entre contas: **Não verificado** nas duas lojas) |
+| C | Google como pessoa física agora; Apple como empresa quando o CNPJ sair | A Play segue o calendário. A Apple só é necessária para o TestFlight do piloto (semana 12, 01 a 07/03): dá cerca de 10 semanas para CNPJ, D-U-N-S e cadastro |
+
+Recomendação do Chief of Staff: **C**. Tira a Play do caminho crítico e deixa a empresa com folga onde o nome dela mais aparece. O tipo da empresa conta: a Apple só aceita pessoa jurídica como organização, e **Não verificado** se o MEI permite a atividade de software e se a D&B o trata como pessoa jurídica.
+
 ## O que muda com contas de empresa
 
 - **Prazo:** o D-U-N-S leva até 5 dias úteis para sair e mais 2 para a Apple enxergar (página de ajuda da Apple, 12/12). Depois vêm as verificações das duas lojas (prazo **Não verificado**). Ainda cabe nos 07/02 se o pedido do D-U-N-S sair na semana 1.
