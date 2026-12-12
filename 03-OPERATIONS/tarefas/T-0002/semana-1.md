@@ -11,7 +11,7 @@ Quebra do Tech Lead (proposta), feita no turno de 11/12/2026 depois da aprovaç�
 | S1-03 | Baixar o backup do banco e do Storage do projeto pausado | Founder | 1,5 | S1-02 | Banco de produção (se precisar restaurar) | Arquivo com tamanho e sha256, ou registro de "impossível" |
 | S1-04 | Congelar o `mannaflow-web`: desligar a publicação automática | Founder | 0,5 | — | Publicar | Print da configuração |
 | S1-05 | Rodar o gitleaks em todo o histórico, num clone separado | devops + security | 1 | D3 | Dependências (instalar o gitleaks) | Relatório. Tudo o que aparecer volta para S1-01/02 |
-| S1-06 | Abrir as contas da Apple e da Google no tipo escolhido | Founder | 1 | D2 | Custos (valor **Não verificado**) | Prints dos cadastros enviados |
+| S1-06 | Pedir o D-U-N-S e abrir as contas da Apple e da Google como empresa (D2) | Founder | 1 | D2 | Custos (valor **Não verificado**) | Prints dos cadastros enviados |
 | S1-07 | Montar o monorepo `holyflow` (D-0006) e copiar o código vivo sem os arquivos com segredo nem o legado Firebase | devops | 3 | D3 | Escopo, Dependências, Publicar (push) | Árvore de pastas, typecheck rodado, gitleaks zerado no ramo |
 | S1-08 | CI com build, typecheck e gitleaks; corrigir o `mobile/AGENTS.md` | devops | 1 | S1-07 | Publicar (merge) | Log do CI verde |
 | S1-09 | Baixar os 38 arquivos do Manna (`dpl_D3f1zyZVB63MCBEtmYrCFdN8Ca3S`) para `apps/web`, listando só os nomes das variáveis | devops | 1 | S1-07 | — (leitura) | Lista dos arquivos; conferir se o lockfile está entre eles |
@@ -44,7 +44,7 @@ Quebra do Tech Lead (proposta), feita no turno de 11/12/2026 depois da aprovaç�
 | Decisão | Como ficou | Quem faz e quando |
 |---|---|---|
 | D1 | (a) revogar as duas chaves | Founder, até 15/12, pelo `roteiro-founder-semana-1.md` |
-| D2 | **Em aberto.** "aprovado" não escolhe entre pessoa física e empresa | Pergunta de volta no HQ. S1-06 parada |
+| D2 | (b) **Empresa**, respondida no HQ às 09h55 (`aprovacoes/ev-20261212-0003`, nota "Empresa") | Founder: CNPJ, D-U-N-S e cadastros, pelo roteiro. Falta saber se já existe CNPJ e de que tipo |
 | D3 | (a) D-0006 aceita, repositório privado `holyflow`, push em ramos, `npm install` só das versões travadas, gitleaks | Criar o repositório, instalar o gitleaks e rodar `npm install` ficam para uma sessão com o Founder presente: o turno não cria repositório nem instala nada (`turno.md`). S1-05, S1-07 e S1-08 esperam essa sessão |
 | D4 | (a) baixar o backup pelo painel | Founder, pelo roteiro. Se o painel exigir restaurar o projeto, é banco de produção: sessão com o Founder presente |
 
@@ -62,4 +62,11 @@ Quebra do Tech Lead (proposta), feita no turno de 11/12/2026 depois da aprovaç�
 - O `mobile/AGENTS.md` manda ler a documentação do Expo v56, mas o código usa `"expo": "~54.0.0"` (`mobile/package.json:14`).
 - Horas: a T-0002 reservou 4 h para o monorepo e o F1 do roadmap previa 6 h; o CI ficou com 1 h. Se estourar, o resto vai para a semana 2.
 
-**Status:** "Em execução · semana 1" desde 12/12, com D2 em aberto. Revisão no G0 em 20/12.
+## O que muda com contas de empresa
+
+- **Prazo:** o D-U-N-S leva até 5 dias úteis para sair e mais 2 para a Apple enxergar (página de ajuda da Apple, 12/12). Depois vêm as verificações das duas lojas (prazo **Não verificado**). Ainda cabe nos 07/02 se o pedido do D-U-N-S sair na semana 1.
+- **Tipo de empresa:** a Apple só aceita como organização uma pessoa jurídica; empresário individual se cadastra como pessoa física. **Não verificado:** como a D&B classifica um MEI. Se não houver CNPJ de pessoa jurídica, abrir um é cadastro do governo, com custo e prazo próprios, e o plano volta para decisão.
+- **Play:** o teste fechado de 14 dias com 12 testadores é exigido de contas pessoais. Com conta de empresa ele deixa de ser obrigatório para publicar; o piloto de 18/02 continua, porque é como as igrejas recebem o app.
+- **O que a Google pede da empresa:** D-U-N-S, telefone e site da organização, e e-mails e telefones verificados por código (Play Console Help, 12/12).
+
+**Status:** "Em execução · semana 1" desde 12/12. Revisão no G0 em 20/12.

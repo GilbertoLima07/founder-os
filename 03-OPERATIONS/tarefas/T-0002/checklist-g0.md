@@ -10,7 +10,8 @@ A semana 1 fecha quando cada linha tiver a evidência real anexada à T-0002. O 
 | 4 | Backup do banco baixado, ou registrado como impossível | Nome, tamanho e sha256 do `.backup`; ou print + registro na T-0002 | Founder | Pendente |
 | 5 | Arquivos do Storage baixados (cada bucket) | Lista de buckets com número de arquivos e tamanho | Founder | Pendente |
 | 6 | `mannaflow-web` sem publicação automática | Print de **Settings > Git** no Vercel | Founder | Pendente |
-| 7 | D2 respondida (pessoa física ou empresa) | Palavras do Founder registradas na T-0002 | Founder | Em aberto |
+| 7 | D2 respondida: empresa | Registrada na T-0002 (`aprovacoes/ev-20261212-0003`) | Founder | Feito |
+| 7b | CNPJ de pessoa jurídica confirmado e D-U-N-S pedido | Tipo do CNPJ; print da consulta ou do pedido na D&B | Founder | Pendente |
 | 8 | Repositório privado `holyflow` criado | Link do repositório e print da visibilidade "Private" | Founder (sessão presente) | Pendente |
 | 9 | gitleaks no histórico completo do `louveflow-pro` | Relatório (JSON) com o número de achados; cada achado com destino: revogado ou falso positivo | devops + security | Pendente |
 | 10 | Monorepo com o código vivo, sem os arquivos com segredo nem o Firebase | Árvore de pastas, log do typecheck, gitleaks zerado no ramo | devops → tech-lead → qa | Pendente |

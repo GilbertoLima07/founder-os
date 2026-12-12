@@ -58,11 +58,43 @@ Objetivo: nenhum push novo publica o site sozinho até a semana 2.
 3. Não apague o projeto nem a publicação atual: o S1-09 baixa os 38 arquivos dela.
 4. Print da configuração.
 
-## S1-06 · Contas da Apple e da Google (depende de D2)
+## S1-06 · Contas da Apple e da Google como empresa (D2, ~1 h de você, prazo das lojas à parte)
 
-**Parado até você responder a D2:** pessoa física ou empresa (CNPJ + D-U-N-S, até 30 dias). O calendário supõe pessoa física, com 14 dias de teste fechado na Play. As taxas das duas lojas geram custo (valor **Não verificado**), e abrir conta é seu.
+Decidido em 12/12 no HQ. Cada passo abaixo é cadastro seu: os agentes não abrem conta, não pedem número em seu nome e não pagam taxa. As taxas das duas lojas geram custo (valor **Não verificado**: confira na própria loja antes de pagar).
 
-Assim que escolher, o roteiro de cadastro entra aqui.
+### Passo 0 · Confirmar o CNPJ (antes de tudo)
+
+1. Veja se já existe um CNPJ para usar e de que tipo ele é.
+2. A Apple só aceita como organização uma **pessoa jurídica**. Empresa individual ("sole proprietorship or single-person business") ela manda cadastrar como pessoa física (ajuda da Apple sobre D-U-N-S, 12/12). Uma LTDA ou SLU tende a servir; **Não verificado:** como a D&B classifica um MEI.
+3. Se não houver CNPJ de pessoa jurídica, pare aqui e avise: abrir empresa é cadastro do governo, com custo e prazo próprios, e muda o calendário.
+
+### Passo 1 · D-U-N-S (gratuito)
+
+1. Use a consulta de D-U-N-S da Apple (página "D-U-N-S Number" na ajuda da conta de desenvolvedor) com a **razão social** exata do CNPJ. Nome fantasia não vale.
+2. Se a empresa não aparecer, peça o número gratuito pela própria consulta: razão social, endereço da sede, endereço de correspondência e seu contato de trabalho. A D&B pode ligar pedindo documentos da empresa; deixe o cartão CNPJ e o contrato social à mão.
+3. Prazo pela Apple: até 5 dias úteis para o número sair e mais 2 para a Apple enxergar. Se passar de duas semanas, a própria página indica o contato da D&B.
+4. O mesmo número serve para a Google.
+
+### Passo 2 · O que separar antes de cadastrar
+
+- Site da empresa com domínio próprio e e-mail nesse domínio (as duas lojas pedem; **Não verificado:** se o domínio do HolyFlow já tem e-mail).
+- Telefone público da empresa (o mesmo do site ou do cadastro da D&B).
+- Conta Google e Apple ID que vão ser donos das contas, com verificação em duas etapas ligada.
+
+### Passo 3 · Google Play (depois do D-U-N-S)
+
+1. Play Console, criar conta do tipo **organização**.
+2. Informe D-U-N-S, telefone e site da organização, e o contato e os dados de desenvolvedor. Os e-mails e telefones são verificados por código; nome e endereço da empresa são verificados pelo perfil de pagamentos.
+3. Pague a taxa única de cadastro (valor **Não verificado**).
+4. Pela ajuda da Play (12/12), o teste fechado de 14 dias com 12 testadores é exigido de contas pessoais criadas depois de 13/11/2023. Com conta de organização ele não deveria ser obrigatório; o piloto de 18/02 segue igual.
+
+### Passo 4 · Apple (depois do D-U-N-S estar visível)
+
+1. Programa de desenvolvedor da Apple, cadastro como **empresa/organização**, com o Apple ID dono.
+2. Você precisa ter poder legal para assinar pela empresa; a Apple pode ligar para confirmar.
+3. Aceitar os termos e pagar a anuidade são seus (valor **Não verificado**).
+
+Evidência para o G0: tipo do CNPJ, print da consulta ou do pedido do D-U-N-S, e prints dos cadastros enviados nas duas lojas, sem dados de cartão.
 
 ## Sessão com você presente (proposta: antes de 18/12)
 
