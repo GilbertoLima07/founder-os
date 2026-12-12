@@ -7,7 +7,7 @@
 | [D-0003](D-0003-app-unico-com-modulos.md) | Um app mobile HolyFlow com módulos | Aceita |
 | [D-0004](D-0004-doxa-musico-avulso.md) | Doxa vendido também para músico avulso | Aceita |
 | [D-0005](D-0005-compra-fora-do-app.md) | Compra sempre no site, nunca dentro do app | Aceita |
-| [D-0006](D-0006-monorepo-holyflow.md) | Monorepo novo `holyflow`, sem o histórico do `louveflow-pro` | Proposta |
+| [D-0006](D-0006-monorepo-holyflow.md) | Monorepo novo `holyflow`, sem o histórico do `louveflow-pro` | Aceita |
 | [D-0007](D-0007-banco-novo-sao-paulo.md) | Banco novo no Supabase em São Paulo; projeto pausado só como backup | Proposta |
 | [D-0008](D-0008-auth-supabase-jwt-na-api.md) | Login direto no Supabase Auth; API valida o JWT do Supabase e não emite token | Proposta |
 | [D-0009](D-0009-espaco-como-unidade-de-isolamento.md) | "Espaço" (igreja ou pessoal) como unidade de isolamento; igreja ativa validada por vínculo | Proposta |

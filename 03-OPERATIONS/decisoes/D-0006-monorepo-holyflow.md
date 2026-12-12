@@ -5,8 +5,8 @@
 | Produto | HolyFlow Labs |
 | Data | 2026-12-11 |
 | Proposta por | software-architect (T-0001) |
-| Status | Proposta |
-| Aprovação do Founder | (pendente) |
+| Status | Aceita |
+| Aprovação do Founder | 2026-12-12, "aprovado" no HQ (D3 da semana 1 da T-0002, `aprovacoes/ev-20261211-0020`) |
 
 ## Contexto
 

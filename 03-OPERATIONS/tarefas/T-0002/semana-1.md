@@ -37,12 +37,29 @@ Quebra do Tech Lead (proposta), feita no turno de 11/12/2026 depois da aprovaç�
 
 **D4. Como fica o backup?** (a) Baixar pelo painel. Se exigir restaurar: revogar as chaves, restaurar, baixar e pausar de novo. (b) Registrar como impossível. Recomendação: **(a)**. A janela para baixar tem prazo (data da pausa **Não verificado**).
 
+## Resposta do Founder (12/12/2026)
+
+"aprovado" no HQ, sem nota (`aprovacoes/ev-20261211-0020`). Validada pelo turno: mesmo id do evento de aprovação, mesma tarefa e etapa, horário posterior.
+
+| Decisão | Como ficou | Quem faz e quando |
+|---|---|---|
+| D1 | (a) revogar as duas chaves | Founder, até 15/12, pelo `roteiro-founder-semana-1.md` |
+| D2 | **Em aberto.** "aprovado" não escolhe entre pessoa física e empresa | Pergunta de volta no HQ. S1-06 parada |
+| D3 | (a) D-0006 aceita, repositório privado `holyflow`, push em ramos, `npm install` só das versões travadas, gitleaks | Criar o repositório, instalar o gitleaks e rodar `npm install` ficam para uma sessão com o Founder presente: o turno não cria repositório nem instala nada (`turno.md`). S1-05, S1-07 e S1-08 esperam essa sessão |
+| D4 | (a) baixar o backup pelo painel | Founder, pelo roteiro. Se o painel exigir restaurar o projeto, é banco de produção: sessão com o Founder presente |
+
+## Preparado pelo turno de 12/12
+
+- `roteiro-founder-semana-1.md`: passo a passo de S1-01, S1-02, S1-03, S1-04 e S1-06.
+- `checklist-g0.md`: as evidências que fecham a semana em 20/12.
+- `rascunhos-monorepo.md`: árvore, `package.json` dos workspaces, CI e `AGENTS.md`, em texto, para a sessão do monorepo.
+
 ## Pendências
 
-- Onde está o HTML do Atlas (o Founder ainda não informou).
+- HTML do Atlas: o Founder enviou em 12/12 (`atlasflow-landing.html` e `atlasflow-app.html`). Estão na pasta do projeto no Claude Duet, fora dos repositórios; S1-10 os copia para `legado/` quando o monorepo existir. sha256 de referência (12/12): `atlasflow-app.html` ee70221f…02ab5 (257.274 bytes) e `atlasflow-landing.html` dfe6a38d…cdda2 (40.691 bytes).
 - **Não verificado:** a data da pausa do Supabase, o plano da Vercel do `mannaflow-web` (o Hobby não permite uso comercial), se existe CNPJ e o acesso do devops ao GitHub para o clone completo.
 - O gitleaks precisa de um clone completo do `louveflow-pro` (a cópia usada nesta quebra é rasa).
 - O `mobile/AGENTS.md` manda ler a documentação do Expo v56, mas o código usa `"expo": "~54.0.0"` (`mobile/package.json:14`).
 - Horas: a T-0002 reservou 4 h para o monorepo e o F1 do roadmap previa 6 h; o CI ficou com 1 h. Se estourar, o resto vai para a semana 2.
 
-**Próximo status:** "Em execução · semana 1", depois de D1 a D4. Revisão no G0 em 20/12.
+**Status:** "Em execução · semana 1" desde 12/12, com D2 em aberto. Revisão no G0 em 20/12.
