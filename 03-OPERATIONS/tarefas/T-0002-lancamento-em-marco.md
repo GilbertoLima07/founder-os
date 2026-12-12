@@ -7,7 +7,7 @@
 | Pedido do Founder | Pelo HQ: "Montem um plano de redução de horas para o lançamento, quero lançar até março/2027" e, no ajuste da T-0001: "preciso que seja reduzido o tempo para lançamento até fev/2027 - março/2027" |
 | Objetivo | O menor lançamento real que caiba até 31/03/2027 |
 | Squad | product-manager (cortes), tech-lead (horas e calendário), security-privacy-engineer (piso de segurança) |
-| Status | Aguardando aprovação |
+| Status | Em execução · semana 1 |
 
 ## Resultado
 
@@ -63,7 +63,7 @@ Margem até o piloto: praticamente zero. Se, na semana 5, banco e núcleo passar
 
 ## O que precisa ser verdade
 
-1. Semana 1: decidir contas da Apple e da Google como pessoa física ou empresa (CNPJ + D-U-N-S leva até 30 dias); contas aprovadas até 07/02.
+1. Contas das lojas pela **opção C** (escolha do Founder no chat em 12/12, 10h28, depois de saber que ainda não há CNPJ): Google Play como pessoa física agora, aprovada até 07/02, com o teste fechado de 14 dias e 12 testadores a partir de 18/02; Apple como empresa assim que o CNPJ sair, aprovada até o fim de fevereiro para o TestFlight do piloto (semana 12). Antes disso a decisão era empresa para as duas. Pede CNPJ de pessoa jurídica (a Apple manda empresário individual se cadastrar como pessoa física) e D-U-N-S. Pela documentação das lojas (12/12): o teste fechado de 14 dias com 12 testadores é exigido de contas **pessoais** da Play, então a conta de empresa não depende dele para publicar; o piloto continua usando o teste fechado. **Não verificado:** se já existe CNPJ e de que tipo.
 2. Asaas aprovado até a semana 9, ou cobrança por PIX direto.
 3. 5 igrejas confirmadas até a semana 8, com 12 testadores ativos a partir de 18/02.
 4. Aprovações já previstas: revogar as chaves (semana 1), bibliotecas de teste (semana 5), custos de produção (semana 12).
@@ -78,6 +78,11 @@ Margem até o piloto: praticamente zero. Se, na semana 5, banco e núcleo passar
 
 | Data | Etapa | Palavras do Founder |
 |---|---|---|
+| 2026-12-11 | Plano (Opção A e cortes) | aprovado no HQ |
+| 2026-12-12 | Etapa 4 · decisões D1 a D4 da semana 1 | "aprovado" no HQ, sem nota (`aprovacoes/ev-20261211-0020`, 08h41 de Brasília). Lido como a recomendação em D1, D3 e D4. D2 (pessoa física ou empresa) não tem escolha nessa resposta e voltou como pergunta |
+| 2026-12-12 | Etapa 4 · D2, tipo das contas das lojas | "aprovado" no HQ com a nota "Empresa" (`aprovacoes/ev-20261212-0003`, 09h55 de Brasília) |
+| 2026-12-12 | Etapa 4 · contas das lojas sem CNPJ | No chat, 10h28: "3, pode ser!" (opção C: Google pessoa física agora, Apple empresa depois do CNPJ) |
+| 2026-12-12 | Etapa 4 · decisões do banco (D-0007, D-0009, D-0010, D-0013) | No chat, 11h03: "Aprovo as quatro" (resposta à pergunta do HQ `ev-20261212-0010`). Banco novo começa na semana 2, em 21/12 |
 
 ## Registro de execução
 
@@ -87,3 +92,8 @@ Margem até o piloto: praticamente zero. Se, na semana 5, banco e núcleo passar
 | 2026-12-11 | product-manager | Opção A (128 h); Opção B recusada | Este arquivo |
 | 2026-12-11 | tech-lead | Horas revistas para 138 h; calendário semana a semana | Este arquivo |
 | 2026-12-11 | security-privacy-engineer | Exigiu achado 3, N4, N7 e registro de concessões | Este arquivo |
+| 2026-12-11 | tech-lead | Quebra da semana 1 e 4 decisões para o Founder (turno agendado) | `T-0002/semana-1.md` |
+| 2026-12-12 | Chief of Staff | Aprovação D1–D4 validada no HQ; D-0006 aceita; roteiro dos passos do Founder, checklist do G0 e rascunhos do monorepo | `T-0002/semana-1.md`, `T-0002/roteiro-founder-semana-1.md`, `T-0002/checklist-g0.md`, `T-0002/rascunhos-monorepo.md` |
+| 2026-12-12 | Chief of Staff | D2 = empresa registrada; roteiro do CNPJ, do D-U-N-S e dos cadastros nas lojas | `T-0002/roteiro-founder-semana-1.md` |
+| 2026-12-12 | Chief of Staff | Pedido do HQ "Adiantar o planejamento": esquema do banco da v1 e semana 2 com critérios de aceite (propostas para architect, security e tech-lead) | `T-0002/esquema-banco-v1.md`, `T-0002/semana-2.md` |
+| 2026-12-12 | Chief of Staff | D-0007, D-0009, D-0010 e D-0013 aceitas; semana 2 confirmada para começar o banco em 21/12 (nada executado no banco) | `decisoes/`, `T-0002/semana-2.md`, `T-0002/esquema-banco-v1.md` |
