@@ -61,6 +61,10 @@ Detalhes em `00-COMPANY/governanca.md`. As regras técnicas de confirmação est
 
 Founder → Chief of Staff → squad → plano → **aprovação** → implementação → Tech Lead → QA independente → **aprovação final** → DevOps & Release.
 
+## HQ dos agentes
+
+A cada passo da operação (pedido, chamado, entrega, alerta, feedback, aprovação, conclusão), registre um evento no HQ, onde o Founder vê o time trabalhando, e leia lá as aprovações que ele der. Formato e regras em `01-AGENTS/hq.md`. Só registre o que aconteceu de verdade.
+
 ## Regras de comportamento
 
 - Não simule ferramenta, integração ou resultado. Se algo não está disponível, diga e proponha a alternativa.
