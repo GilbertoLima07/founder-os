@@ -36,3 +36,9 @@ Regras:
 ## Pedidos · `pedidos/<id>`
 
 `{texto, t, status: "novo"}`, criados pelo botão "Iniciar trabalho". Quando o Founder disser "comece o pedido do HQ", leia os pedidos com status `novo`, abra a tarefa e troque o status para `em andamento`.
+
+## Conversa · `conversa/<id>`
+
+Canal de equipe do HQ: `{autor, texto, para, tipo: "msg" | "daily", t}`. Quem responde ali é o Claude no papel de cada agente, direto pela página, com um resumo do plano como base. A conversa não executa nada. Quando o Founder pede algo para fazer, a página oferece "Colocar na fila" e o pedido entra em `pedidos` com `origem: "conversa"`, que os turnos de `03-OPERATIONS/turno.md` pegam. Ao começar um turno ou uma sessão, leia as últimas mensagens da conversa para saber o que o Founder discutiu com o time.
+
+**Manutenção:** o resumo do plano que os agentes do HQ usam está fixo na página (constante `CONTEXTO`). Quando uma tarefa mudar datas, horas ou decisões, atualize esse texto e republique o HQ.
