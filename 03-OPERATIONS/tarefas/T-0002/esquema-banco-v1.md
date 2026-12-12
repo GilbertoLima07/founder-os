@@ -6,7 +6,7 @@ Base: seção 3 de `02-PRODUCTS/holyflow/arquitetura-alvo.md` (modelo completo) 
 
 ## Depende de aprovação
 
-O esquema se apoia em decisões que ainda estão como **Proposta**: D-0007 (banco novo em São Paulo), D-0008 (login no Supabase, JWT validado na API), D-0009 (espaço), D-0010 (direitos materializados) e D-0013 (banco fechado ao cliente). Sem a aprovação delas, a semana 2 não começa o banco (pergunta no HQ).
+O esquema se apoia em D-0007 (banco novo em São Paulo), D-0009 (espaço), D-0010 (direitos materializados) e D-0013 (banco fechado ao cliente), **aceitas pelo Founder em 12/12/2026** ("Aprovo as quatro"), e em D-0008 (login no Supabase, JWT validado na API), que segue como **Proposta** e precisa de resposta antes do JWT na API (semana 4, a partir de 04/01).
 
 ## 1. O que entra na v1 e o que fica para depois
 
