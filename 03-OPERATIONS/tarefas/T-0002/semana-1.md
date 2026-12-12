@@ -4,7 +4,7 @@ Quebra do Tech Lead (proposta), feita no turno de 11/12/2026 depois da aprovaç�
 
 **Portão G0 (20/12):** as duas chaves revogadas (com prints), backup baixado (com tamanho e hash) ou registrado como impossível, relatório do gitleaks e o `mannaflow-web` congelado.
 
-| Id | O que é | Responsável | h | Depende de | Precisa do Founder? | Pronto quando (evidência) |
+| Id | O que é | Responsável | h | Depende de | Precisa do Founder? | Critério de aceite (evidência) |
 |---|---|---|---|---|---|---|
 | S1-01 | Revogar a chave do Gemini e ver o uso e a cobrança dela no período | Founder | 0,5 | — | Credenciais | Print da chave revogada e da tela de uso |
 | S1-02 | Revogar a chave secreta do Supabase (`radar_soul_e2e.js:4`) | Founder | 0,5 | — | Credenciais | Print. **Não verificado:** se o painel deixa revogar com o projeto pausado |
@@ -53,6 +53,8 @@ Quebra do Tech Lead (proposta), feita no turno de 11/12/2026 depois da aprovaç�
 - `roteiro-founder-semana-1.md`: passo a passo de S1-01, S1-02, S1-03, S1-04 e S1-06.
 - `checklist-g0.md`: as evidências que fecham a semana em 20/12.
 - `rascunhos-monorepo.md`: árvore, `package.json` dos workspaces, CI e `AGENTS.md`, em texto, para a sessão do monorepo.
+- `esquema-banco-v1.md`: recorte do banco novo para a v1, tabela `concessoes`, ordem das migrações e critérios de aceite.
+- `semana-2.md`: semana 2 (21 a 27/12) detalhada, com critérios de aceite.
 
 ## Pendências
 

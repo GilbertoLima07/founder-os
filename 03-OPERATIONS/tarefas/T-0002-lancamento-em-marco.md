@@ -93,3 +93,4 @@ Margem até o piloto: praticamente zero. Se, na semana 5, banco e núcleo passar
 | 2026-12-11 | tech-lead | Quebra da semana 1 e 4 decisões para o Founder (turno agendado) | `T-0002/semana-1.md` |
 | 2026-12-12 | Chief of Staff | Aprovação D1–D4 validada no HQ; D-0006 aceita; roteiro dos passos do Founder, checklist do G0 e rascunhos do monorepo | `T-0002/semana-1.md`, `T-0002/roteiro-founder-semana-1.md`, `T-0002/checklist-g0.md`, `T-0002/rascunhos-monorepo.md` |
 | 2026-12-12 | Chief of Staff | D2 = empresa registrada; roteiro do CNPJ, do D-U-N-S e dos cadastros nas lojas | `T-0002/roteiro-founder-semana-1.md` |
+| 2026-12-12 | Chief of Staff | Pedido do HQ "Adiantar o planejamento": esquema do banco da v1 e semana 2 com critérios de aceite (propostas para architect, security e tech-lead) | `T-0002/esquema-banco-v1.md`, `T-0002/semana-2.md` |
