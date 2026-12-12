@@ -11,7 +11,7 @@ Quebra do Tech Lead (proposta), feita no turno de 11/12/2026 depois da aprovaç�
 | S1-03 | Baixar o backup do banco e do Storage do projeto pausado | Founder | 1,5 | S1-02 | Banco de produção (se precisar restaurar) | Arquivo com tamanho e sha256, ou registro de "impossível" |
 | S1-04 | Congelar o `mannaflow-web`: desligar a publicação automática | Founder | 0,5 | — | Publicar | Print da configuração |
 | S1-05 | Rodar o gitleaks em todo o histórico, num clone separado | devops + security | 1 | D3 | Dependências (instalar o gitleaks) | Relatório. Tudo o que aparecer volta para S1-01/02 |
-| S1-06 | Pedir o D-U-N-S e abrir as contas da Apple e da Google como empresa (D2) | Founder | 1 | D2 | Custos (valor **Não verificado**) | Prints dos cadastros enviados |
+| S1-06 | Abrir a conta da Google Play como pessoa física; Apple como empresa depois do CNPJ (opção C) | Founder | 1 | D2 | Custos (valor **Não verificado**) | Prints dos cadastros enviados |
 | S1-07 | Montar o monorepo `holyflow` (D-0006) e copiar o código vivo sem os arquivos com segredo nem o legado Firebase | devops | 3 | D3 | Escopo, Dependências, Publicar (push) | Árvore de pastas, typecheck rodado, gitleaks zerado no ramo |
 | S1-08 | CI com build, typecheck e gitleaks; corrigir o `mobile/AGENTS.md` | devops | 1 | S1-07 | Publicar (merge) | Log do CI verde |
 | S1-09 | Baixar os 38 arquivos do Manna (`dpl_D3f1zyZVB63MCBEtmYrCFdN8Ca3S`) para `apps/web`, listando só os nomes das variáveis | devops | 1 | S1-07 | — (leitura) | Lista dos arquivos; conferir se o lockfile está entre eles |
@@ -74,7 +74,9 @@ O Founder informou no chat em 12/12: ainda não há CNPJ, ele vai abrir. As cont
 | B | Abrir as duas lojas como pessoa física agora e passar os apps para a empresa depois | Calendário original, que já contava com os 14 dias de teste fechado. O seu nome aparece como vendedor até a transferência (transferência entre contas: **Não verificado** nas duas lojas) |
 | C | Google como pessoa física agora; Apple como empresa quando o CNPJ sair | A Play segue o calendário. A Apple só é necessária para o TestFlight do piloto (semana 12, 01 a 07/03): dá cerca de 10 semanas para CNPJ, D-U-N-S e cadastro |
 
-Recomendação do Chief of Staff: **C**. Tira a Play do caminho crítico e deixa a empresa com folga onde o nome dela mais aparece. O tipo da empresa conta: a Apple só aceita pessoa jurídica como organização, e **Não verificado** se o MEI permite a atividade de software e se a D&B o trata como pessoa jurídica.
+**Escolha do Founder (chat, 12/12, 10h28): C.** "3, pode ser!", respondendo à lista A, B, C.
+
+Recomendação do Chief of Staff era **C**. Tira a Play do caminho crítico e deixa a empresa com folga onde o nome dela mais aparece. O tipo da empresa conta: a Apple só aceita pessoa jurídica como organização, e **Não verificado** se o MEI permite a atividade de software e se a D&B o trata como pessoa jurídica.
 
 ## O que muda com contas de empresa
 

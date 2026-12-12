@@ -63,7 +63,7 @@ Margem até o piloto: praticamente zero. Se, na semana 5, banco e núcleo passar
 
 ## O que precisa ser verdade
 
-1. Contas da Apple e da Google como **empresa** (decidido em 12/12), aprovadas até 07/02. Pede CNPJ de pessoa jurídica (a Apple manda empresário individual se cadastrar como pessoa física) e D-U-N-S. Pela documentação das lojas (12/12): o teste fechado de 14 dias com 12 testadores é exigido de contas **pessoais** da Play, então a conta de empresa não depende dele para publicar; o piloto continua usando o teste fechado. **Não verificado:** se já existe CNPJ e de que tipo.
+1. Contas das lojas pela **opção C** (escolha do Founder no chat em 12/12, 10h28, depois de saber que ainda não há CNPJ): Google Play como pessoa física agora, aprovada até 07/02, com o teste fechado de 14 dias e 12 testadores a partir de 18/02; Apple como empresa assim que o CNPJ sair, aprovada até o fim de fevereiro para o TestFlight do piloto (semana 12). Antes disso a decisão era empresa para as duas. Pede CNPJ de pessoa jurídica (a Apple manda empresário individual se cadastrar como pessoa física) e D-U-N-S. Pela documentação das lojas (12/12): o teste fechado de 14 dias com 12 testadores é exigido de contas **pessoais** da Play, então a conta de empresa não depende dele para publicar; o piloto continua usando o teste fechado. **Não verificado:** se já existe CNPJ e de que tipo.
 2. Asaas aprovado até a semana 9, ou cobrança por PIX direto.
 3. 5 igrejas confirmadas até a semana 8, com 12 testadores ativos a partir de 18/02.
 4. Aprovações já previstas: revogar as chaves (semana 1), bibliotecas de teste (semana 5), custos de produção (semana 12).
@@ -81,6 +81,7 @@ Margem até o piloto: praticamente zero. Se, na semana 5, banco e núcleo passar
 | 2026-12-11 | Plano (Opção A e cortes) | aprovado no HQ |
 | 2026-12-12 | Etapa 4 · decisões D1 a D4 da semana 1 | "aprovado" no HQ, sem nota (`aprovacoes/ev-20261211-0020`, 08h41 de Brasília). Lido como a recomendação em D1, D3 e D4. D2 (pessoa física ou empresa) não tem escolha nessa resposta e voltou como pergunta |
 | 2026-12-12 | Etapa 4 · D2, tipo das contas das lojas | "aprovado" no HQ com a nota "Empresa" (`aprovacoes/ev-20261212-0003`, 09h55 de Brasília) |
+| 2026-12-12 | Etapa 4 · contas das lojas sem CNPJ | No chat, 10h28: "3, pode ser!" (opção C: Google pessoa física agora, Apple empresa depois do CNPJ) |
 
 ## Registro de execução
 

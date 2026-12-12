@@ -58,43 +58,31 @@ Objetivo: nenhum push novo publica o site sozinho até a semana 2.
 3. Não apague o projeto nem a publicação atual: o S1-09 baixa os 38 arquivos dela.
 4. Print da configuração.
 
-## S1-06 · Contas da Apple e da Google como empresa (D2, ~1 h de você, prazo das lojas à parte)
+## S1-06 · Contas das lojas pela opção C (~1 h de você, prazo das lojas à parte)
 
-Decidido em 12/12 no HQ. Cada passo abaixo é cadastro seu: os agentes não abrem conta, não pedem número em seu nome e não pagam taxa. As taxas das duas lojas geram custo (valor **Não verificado**: confira na própria loja antes de pagar).
+Escolha sua no chat em 12/12: Google Play como pessoa física agora, Apple como empresa depois do CNPJ. Cada passo abaixo é cadastro seu: os agentes não abrem conta, não pedem número em seu nome e não pagam taxa. Os valores das taxas são **Não verificado**: confira na própria loja antes de pagar.
 
-### Passo 0 · Confirmar o CNPJ (antes de tudo)
+### Agora (semana 1) · Google Play como pessoa física
 
-1. Veja se já existe um CNPJ para usar e de que tipo ele é.
-2. A Apple só aceita como organização uma **pessoa jurídica**. Empresa individual ("sole proprietorship or single-person business") ela manda cadastrar como pessoa física (ajuda da Apple sobre D-U-N-S, 12/12). Uma LTDA ou SLU tende a servir; **Não verificado:** como a D&B classifica um MEI.
-3. Se não houver CNPJ de pessoa jurídica, pare aqui e avise: abrir empresa é cadastro do governo, com custo e prazo próprios, e muda o calendário.
+1. Use uma conta Google sua, com verificação em duas etapas ligada.
+2. Play Console, criar conta do tipo **pessoal**. A Google pede verificação de identidade e de contato (**Não verificado:** a lista exata de documentos hoje).
+3. Pague a taxa única de cadastro.
+4. Conta pessoal criada depois de 13/11/2023 precisa de teste fechado com 12 testadores por 14 dias antes de publicar (ajuda da Play, 12/12). O plano já conta com isso: teste fechado no ar em 18/02, com as igrejas do piloto.
+5. Seu nome aparece como desenvolvedor na Play até os apps passarem para a conta da empresa. **Não verificado:** como é a transferência hoje; o devops confere antes de pedir.
 
-### Passo 1 · D-U-N-S (gratuito)
+### Em paralelo · abrir a empresa
 
-1. Use a consulta de D-U-N-S da Apple (página "D-U-N-S Number" na ajuda da conta de desenvolvedor) com a **razão social** exata do CNPJ. Nome fantasia não vale.
-2. Se a empresa não aparecer, peça o número gratuito pela própria consulta: razão social, endereço da sede, endereço de correspondência e seu contato de trabalho. A D&B pode ligar pedindo documentos da empresa; deixe o cartão CNPJ e o contrato social à mão.
-3. Prazo pela Apple: até 5 dias úteis para o número sair e mais 2 para a Apple enxergar. Se passar de duas semanas, a própria página indica o contato da D&B.
-4. O mesmo número serve para a Google.
+1. Converse com o contador sobre o tipo. A Apple só aceita como organização uma **pessoa jurídica**; empresário individual entra como pessoa física (ajuda da Apple sobre D-U-N-S, 12/12). **Não verificado:** se o MEI permite atividade de software e como a D&B o classifica. Uma SLU ou LTDA tende a servir.
+2. Abertura, custo e prazo são seus e do contador.
 
-### Passo 2 · O que separar antes de cadastrar
+### Depois do CNPJ · Apple como empresa (até o fim de fevereiro)
 
-- Site da empresa com domínio próprio e e-mail nesse domínio (as duas lojas pedem; **Não verificado:** se o domínio do HolyFlow já tem e-mail).
-- Telefone público da empresa (o mesmo do site ou do cadastro da D&B).
-- Conta Google e Apple ID que vão ser donos das contas, com verificação em duas etapas ligada.
+1. **D-U-N-S (gratuito):** consulta de D-U-N-S da Apple com a **razão social** exata. Se não aparecer, peça pela própria consulta (razão social, endereço da sede, endereço de correspondência, contato de trabalho). Até 5 dias úteis para sair e mais 2 para a Apple enxergar.
+2. **Separe:** site da empresa com domínio próprio, e-mail nesse domínio, telefone público da empresa e o Apple ID dono, com verificação em duas etapas.
+3. **Cadastro:** programa de desenvolvedor da Apple como organização. Você precisa ter poder para assinar pela empresa; a Apple pode ligar para confirmar. Aceitar os termos e pagar a anuidade são seus.
+4. **Prazo do plano:** conta aprovada até o fim de fevereiro, para o TestFlight do piloto na semana 12 (01 a 07/03). Se o CNPJ ainda não tiver saído no começo de fevereiro, o plano volta para você decidir.
 
-### Passo 3 · Google Play (depois do D-U-N-S)
-
-1. Play Console, criar conta do tipo **organização**.
-2. Informe D-U-N-S, telefone e site da organização, e o contato e os dados de desenvolvedor. Os e-mails e telefones são verificados por código; nome e endereço da empresa são verificados pelo perfil de pagamentos.
-3. Pague a taxa única de cadastro (valor **Não verificado**).
-4. Pela ajuda da Play (12/12), o teste fechado de 14 dias com 12 testadores é exigido de contas pessoais criadas depois de 13/11/2023. Com conta de organização ele não deveria ser obrigatório; o piloto de 18/02 segue igual.
-
-### Passo 4 · Apple (depois do D-U-N-S estar visível)
-
-1. Programa de desenvolvedor da Apple, cadastro como **empresa/organização**, com o Apple ID dono.
-2. Você precisa ter poder legal para assinar pela empresa; a Apple pode ligar para confirmar.
-3. Aceitar os termos e pagar a anuidade são seus (valor **Não verificado**).
-
-Evidência para o G0: tipo do CNPJ, print da consulta ou do pedido do D-U-N-S, e prints dos cadastros enviados nas duas lojas, sem dados de cartão.
+Evidência: print do cadastro da Play enviado (sem dados de cartão), tipo da empresa escolhido e, depois, prints do D-U-N-S e do cadastro na Apple.
 
 ## Sessão com você presente (proposta: antes de 18/12)
 
