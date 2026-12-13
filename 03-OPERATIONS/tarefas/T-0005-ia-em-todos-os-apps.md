@@ -52,6 +52,7 @@ Numeração: a T-0004 foi o mockup do app (registrada só no HQ).
 
 | Data | Etapa | Palavras do Founder |
 |---|---|---|
+| 2026-12-13 | Enviar o ramo e abrir o PR (merge fica com ele) | "Enviar e abrir o PR" |
 
 ## Registro de execução
 
@@ -60,3 +61,4 @@ Numeração: a T-0004 foi o mockup do app (registrada só no HQ).
 | 2026-12-13 | Chief of Staff | Pedido lido no chat; T-0005 aberta no HQ | HQ `ev-20261213-0001`, `ev-20261213-0002` |
 | 2026-12-13 | software-architect | Levantamento: IA já existe no código do Doxa (setlist), Soul e Radar; nenhum material cita "Rollflow" (busca no repositório, no mockup e nos HTMLs do Atlas) | Este arquivo |
 | 2026-12-13 | product-manager · software-architect · security | Funções por app, camada de IA, arquitetura dos 5 módulos e D-0016 | Arquivos do Resultado |
+| 2026-12-13 | Founder | Confirmou que "Rollflow" é o HopeFlow; pediu análise de mercado (Product, UX, Growth) com funções inéditas por app, conceitual, sem mudar o plano de março | Chat, 13/12 02:06 UTC |
