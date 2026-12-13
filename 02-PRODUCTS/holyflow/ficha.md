@@ -34,3 +34,6 @@ Marca-mãe em fundo preto (#08090C / #101218), azul ftalo (#13318C → #2555C4 �
 
 - `arquitetura.md` · regras invioláveis, estado atual e achados
 - `roadmap.md` · fases e portões (proposta, a revisar)
+- `camada-ia.md` · gateway de IA compartilhado (proposta, T-0005)
+- `ia-por-app.md` · uma função de IA por mundo e quando entra (proposta, T-0005)
+- `modulos/` · arquitetura de Hope + Soul, Manna, Atlas, Kids e Zelo (proposta, T-0005)
