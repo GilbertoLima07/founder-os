@@ -17,3 +17,4 @@
 | [D-0013](D-0013-banco-fechado-ao-cliente.md) | Banco fechado: clientes só usam o Supabase para login; dados só pela API | Aceita |
 | [D-0014](D-0014-hope-v2-reconstruir-como-modulo.md) | Hope v2: busca com tempo limite e, se não achar, reconstruir como módulo | Proposta |
 | [D-0015](D-0015-conteudo-pessoal-como-dado.md) | Conteúdo do Manna e do Atlas como dado versionado, servido pela API | Proposta |
+| [D-0016](D-0016-gateway-de-ia-com-receitas.md) | Gateway de IA único, com receitas versionadas e resultado sempre como rascunho | Proposta |
