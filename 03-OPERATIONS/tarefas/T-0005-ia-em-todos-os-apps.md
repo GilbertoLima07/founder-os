@@ -40,13 +40,15 @@ Numeração: a T-0004 foi o mockup do app (registrada só no HQ).
 - `02-PRODUCTS/holyflow/camada-ia.md`: gateway, receitas, cota, rascunho, cuidados.
 - `02-PRODUCTS/holyflow/modulos/`: Hope + Soul, Manna, Atlas, Kids, Zelo.
 - `03-OPERATIONS/decisoes/D-0016-gateway-de-ia-com-receitas.md` (Proposta).
+- `02-PRODUCTS/holyflow/funcoes-ineditas.md`: análise de mercado e funções inéditas por app, com a vitrine recomendada (pedido do Founder em 13/12).
 
 ## Perguntas ao Founder
 
-1. "Rollflow" é o HopeFlow?
+1. ~~"Rollflow" é o HopeFlow?~~ Sim, confirmado pelo Founder em 13/12.
 2. Aceita a D-0016?
 3. Atlas: a IA só monta trilhas com etapas já escritas, sem escrever estudo novo?
 4. Manna: a oração gerada uma vez por porção e revisada por você antes de liberar?
+5. A vitrine de funções inéditas (Domingo Conectado, Prontidão do ensaio, Ponte casa-igreja, Retrospectiva do Vaso, Mapa de dons) entra no mockup como "em breve"?
 
 ## Aprovações
 
@@ -61,4 +63,5 @@ Numeração: a T-0004 foi o mockup do app (registrada só no HQ).
 | 2026-12-13 | Chief of Staff | Pedido lido no chat; T-0005 aberta no HQ | HQ `ev-20261213-0001`, `ev-20261213-0002` |
 | 2026-12-13 | software-architect | Levantamento: IA já existe no código do Doxa (setlist), Soul e Radar; nenhum material cita "Rollflow" (busca no repositório, no mockup e nos HTMLs do Atlas) | Este arquivo |
 | 2026-12-13 | product-manager · software-architect · security | Funções por app, camada de IA, arquitetura dos 5 módulos e D-0016 | Arquivos do Resultado |
+| 2026-12-13 | product-strategist · product-designer · growth-sales-strategist | Análise de 15 páginas de apps (louvor, visitantes, devocional, discipulado, kids, voluntários, gestão no Brasil, IA) e funções inéditas por app com diferencial, esforço e demonstração | `02-PRODUCTS/holyflow/funcoes-ineditas.md` |
 | 2026-12-13 | Founder | Confirmou que "Rollflow" é o HopeFlow; pediu análise de mercado (Product, UX, Growth) com funções inéditas por app, conceitual, sem mudar o plano de março | Chat, 13/12 02:06 UTC |
